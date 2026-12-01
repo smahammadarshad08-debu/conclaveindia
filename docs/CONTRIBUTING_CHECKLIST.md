@@ -8,3 +8,7 @@ Before submitting a Pull Request to **AccessMap India**, please verify the follo
 - [ ] **Zero Regressions**: Did all automated unit and static tests pass? (`python -m unittest discover -s tests`)
 - [ ] **Clean Code**: Are variables clearly named, free of dead code, and formatted consistently with `.editorconfig`?
 - [ ] **Documentation**: Are changes reflected in the `README.md`, `CHANGELOG.md`, or relevant document in `docs/`?
+
+## Quick Verification Tips
+- Test tab order using `Tab` / `Shift+Tab` across the route search inputs and filter pills.
+- Confirm focus outlines remain clearly visible in both desktop and mobile drawer views.
