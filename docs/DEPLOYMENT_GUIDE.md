@@ -44,3 +44,12 @@ chmod +x start
 ./start
 ```
 Navigate to `http://localhost:8000` in any modern web browser.
+
+---
+
+## 4. Pre-Deployment Verification
+
+Before promoting a release to Render or Vercel, verify:
+- Static assets load cleanly from `accessmap-site/`.
+- `python -m unittest discover -s tests` exits with status `0`.
+- Mobile bottom sheet and map container render without horizontal overflow.
