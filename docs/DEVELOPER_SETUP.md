@@ -42,3 +42,13 @@ python server.py
 ├── server.py             # Zero-dependency HTTP static server
 └── README.md             # Project overview & quickstart
 ```
+
+---
+
+## 4. Verifying Your Local Setup
+
+After starting the local server, confirm the test suite passes cleanly:
+
+```bash
+python -m unittest discover -s tests
+```
