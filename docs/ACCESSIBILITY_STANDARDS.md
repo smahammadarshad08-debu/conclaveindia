@@ -25,3 +25,11 @@ AccessMap India implements the statutory requirements and design parameters outl
 - **Focus Indicators**: 2px high-visibility outline rings on all interactive buttons, inputs, and toggle switches.
 - **Screen Reader Support**: ARIA landmarks (`role="main"`, `role="region"`, `role="status"`), explicit `aria-label` attributes on icon-only buttons, and live regions (`aria-live="polite"`) for route calculation status.
 - **Keyboard Navigation**: Complete tab order through origin search, destination search, routing profile pills, and live navigation controls.
+
+---
+
+## 3. Field Audit Verification Notes
+
+When recording accessibility audits for new precincts:
+- Verify ramp gradient measurements at both top and bottom transitions.
+- Confirm tactile warning strips are photographed or measured before marking a crossing barrier-free.
